@@ -1,0 +1,38 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 16 de out. de 2025, 16:21:12
+    Author     : dancr
+*/
+/*
+    Arquivo: style.css
+    Estilos customizados
+*/
+
+/* Estilo para centralizar e dar um respiro ao formulário */
+.container {
+    max-width: 800px; /* Limita a largura máxima do formulário */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adiciona uma sombra leve */
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+body {
+    background-color: #f8f9fa; /* Cor de fundo suave */
+}
+
+/* Estilo para campos somente leitura, destacando que são preenchidos pela API */
+input[readonly] {
+    background-color: #e9ecef;
+    opacity: 1;
+}
+
+/* Estilizando o título */
+h2 {
+    color: #007bff; /* Cor primária do Bootstrap */
+    font-weight: 300;
+}
+
